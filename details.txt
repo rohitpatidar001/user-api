@@ -1,0 +1,12 @@
+
+create DB -
+
+CREATE DATABASE user_demo;
+
+Run Application -
+
+UserApiApplication.java
+
+Open Swagger UI -
+
+http://localhost:8080/swagger-ui/index.html
